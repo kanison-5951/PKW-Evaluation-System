@@ -1,2 +1,2 @@
-# PKW-Evaluation-System
+# PKW-ComputerProject-System
 Computer Project Presentation Evaluation System
